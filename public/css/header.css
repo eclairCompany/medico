@@ -1,0 +1,28 @@
+header {
+  background-color: white;
+  min-height: 12vh;
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  box-shadow: 1px 1px 5px rgb(102, 101, 101);
+  overflow: hidden !important;
+}
+header img {
+  width: 120px;
+  height: 120px;
+}
+header .div-connection {
+  background-color: rgb(6, 175, 6);
+  border-radius: 4px;
+  border: none;
+  padding: 5px;
+}
+header .div-connection a {
+  color: white;
+  font-size: 20px;
+  font-family: "lora";
+  text-decoration: none;
+  word-spacing: 2px;
+}
+
+/*# sourceMappingURL=header.css.map */

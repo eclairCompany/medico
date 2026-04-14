@@ -1,0 +1,150 @@
+@use "header.scss" as *;
+@use "footer.scss" as *;
+
+body {
+    background-color: #F2F4F7;
+}
+
+
+
+.welcome {
+    background-image: url("../images/md.webp");
+    background-size: cover;
+    min-height: 40vh;
+    width: 100%; 
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-position: left 60px top -120%;
+
+    .div-text {
+        background-color: rgba(255, 255, 255, 0.4);
+        backdrop-filter: blur(0.5px); 
+        min-height: 40vh; 
+        padding:10px;
+
+        .title {
+            font-family: lora; color:rgb(4, 4, 41); font-size: 26px;
+        }
+
+        p {
+            color:rgb(4, 4, 41); font-size: 18px;
+        }
+
+        .CTA {
+            overflow: hidden;
+    
+            button {
+                margin: 6px;
+                border-radius: 8px !important; border: none !important; outline: none !important;
+                width: 50%; padding: 10px;
+    
+                a {
+                    text-decoration: none; color:white; font-family: "lora", "sans-serif"; font-size: 20px;
+                }
+            }
+        }
+    
+    }
+}
+
+
+form {
+    background-color: white;
+    box-shadow: 1px 1px 5px rgb(49, 49, 49);
+    border-radius: 8px;
+
+    i {
+        font-weight: bold; font-size: 20px;
+    }
+    
+
+    input{
+       outline: none;
+       border: none;
+       background-color: none;
+       color:black; font-family: "lora", "sans-serif"; font-size: 18px;
+       width: calc(90% - 16px) !important;
+    }
+}
+
+.Pharmacie{
+    overflow: hidden !important;
+    width:100%; height: 40vh;
+    background-image: url("../images/pharmacie.webp");
+    background-size: cover;
+    margin-top: 20px;
+}
+
+
+.teleconsultation{
+    .row{
+        .col-5, .col-6 {
+            background-color: white; box-shadow: 1px 1px 5px rgb(102, 101, 101);
+            padding: 8px; margin: 0px;
+           
+            a {
+                display: flex; flex-direction: row; justify-content: space-around; align-items: center; 
+                text-decoration: none; color:rgb(4, 4, 41); font-family: "lora", "sans-serif"; font-size: 20px;
+
+                img {
+                    border-radius: 50%;
+                    width:50px; height:50px;
+                    margin-right: 10px;
+                }
+            }
+        }
+    }
+}
+
+
+
+.Specialites  {
+    h2 {
+        font-family: "lora", "sans-serif"; font-weight: bold; font-size:28px;
+    }
+    
+
+    .divSpecialites {
+        div{
+            background-color: white; 
+            box-shadow: 1px 1px 5px rgb(102, 101, 101);
+            padding: 8px; margin-right: 15px;
+            min-width: 140px !important; min-height: 120px !important;
+
+            a{
+                text-decoration: none; color:black;
+    
+                img {
+                    width:70px; height:70px;
+                    margin: auto;
+                    margin-left: 20px;
+                }
+    
+                span {
+                    font-family: "lora", "sans-serif"; font-size: 20px; 
+                    text-align: center;
+                }
+            }
+        }
+    }
+}
+
+
+.temoignage {
+    overflow: hidden !important;
+
+    h2 {
+        font-family: "lora", "sans-serif"; font-weight: bold; font-size:28px;
+    }
+
+    .card {
+        background-color: white;
+        padding:10px; 
+        min-height: 10vh;
+        box-shadow: 1px 1px 5px rgb(102, 101, 101); 
+
+        p{
+            font-size: 20px; font-family: "lora", "sans-serif";
+        }
+    }
+}

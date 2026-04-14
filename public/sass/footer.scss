@@ -1,0 +1,35 @@
+footer {
+    background-color: #F2F4F7;
+    padding: 10px;
+    overflow: hidden !important;
+
+    .logo {
+        font-size: 28px; font-family: lora; font-weight: bold; color:rgb(7, 7, 97); margin-top: 8px;
+    }
+
+    .row {
+        font-size: 16px; font-family: "lora", "sans-serif"; 
+
+        nav {
+
+            ul {
+                width:100%;
+                padding: 0px;
+
+                li {
+                    list-style-type: none; margin: 0px;
+
+                    a {
+                        text-decoration: none;
+                        font-size: 18px; 
+                        line-height: 34px;
+                    }
+                }
+            }
+        }
+    }
+
+    img {
+        width:55px; height:55px;
+    }
+}

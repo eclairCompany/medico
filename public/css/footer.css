@@ -1,0 +1,35 @@
+footer {
+  background-color: #F2F4F7;
+  padding: 10px;
+  overflow: hidden !important;
+}
+footer .logo {
+  font-size: 28px;
+  font-family: lora;
+  font-weight: bold;
+  color: rgb(7, 7, 97);
+  margin-top: 8px;
+}
+footer .row {
+  font-size: 16px;
+  font-family: "lora", "sans-serif";
+}
+footer .row nav ul {
+  width: 100%;
+  padding: 0px;
+}
+footer .row nav ul li {
+  list-style-type: none;
+  margin: 0px;
+}
+footer .row nav ul li a {
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 34px;
+}
+footer img {
+  width: 55px;
+  height: 55px;
+}
+
+/*# sourceMappingURL=footer.css.map */
